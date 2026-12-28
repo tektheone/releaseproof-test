@@ -1,0 +1,10 @@
+name: ReleaseProof test deployment
+
+on: workflow_dispatch
+
+jobs:
+  test-deployment:
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - run: echo "ReleaseProof deployment event test"
